@@ -8,6 +8,7 @@ authors:
     orcid: "https://orcid.org/0000-0001-6221-9014"
 license: Apache-2.0
 url: "https://mathdiscoveries.org/results/arxiv-1903-01148-b14-asymmetric-code"
+repository-code: "https://github.com/mathdiscoveries/arxiv-1903-01148-b14-asymmetric-code"
 # The IEEE Trans. Inf. Theory 66(9) 2020 version cited in the abstract:
 # Crossref DOI metadata only, paywalled full text not inspected.
 # All claims refer to arXiv:1903.01148v1 only.
