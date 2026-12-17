@@ -18,12 +18,12 @@ sources:
   - title: "A Counterexample to Xie and Luo's Tightness Conjecture for B1[4](2r) at r = 59 and Exact M4(118) = 25 (arXiv:1903.01148 v1)"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/arxiv-1903-01148-b14-asymmetric-code"
+    id: "https://doi.org/10.5281/zenodo.25342373"
     type: original-proof
-    location: "https://mathdiscoveries.org/results/arxiv-1903-01148-b14-asymmetric-code"
+    location: "https://doi.org/10.5281/zenodo.25342373"
     relationship: other
     author_endorsement: participated
-    note: "Archive record and source claim ledger stating all 7 compared Lean 4 theorems, proved with standard axioms only, zero sorry in Solution.lean and the library (outside Challenge.lean's 7 intentional Comparator placeholders), and zero native_decide. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+    note: "Archive record and source claim ledger stating all 7 compared Lean 4 theorems, proved with standard axioms only, zero sorry in Solution.lean and the library (outside Challenge.lean's 7 intentional Comparator placeholders), and zero native_decide. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/arxiv-1903-01148-b14-asymmetric-code."
   - title: "Asymmetric Single Magnitude Four Error Correcting Codes"
     authors:
       - "Derong Xie"
