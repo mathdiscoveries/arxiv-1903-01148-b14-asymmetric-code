@@ -1,0 +1,190 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "A Counterexample to Xie and Luo's Tightness Conjecture for B1[4](2r) at r = 59 and Exact M4(118) = 25 (arXiv:1903.01148 v1)"
+  description: "Derong Xie and Jinquan Luo (arXiv:1903.01148v1, Section V; published IEEE Trans. Inf. Theory 66(9):5322-5334, 2020, Crossref DOI metadata only, paywalled full text not inspected) proved lower bounds in Theorems 3-8 on the maximal size M_4(2r) of B_1[4](2r) asymmetric error-correcting sets and conjectured tightness for all gcd(r, 6) = 1 after checking r <= 53. This self-contained zero-Mathlib pure-kernel Lean 4 package disproves the conjecture in the Theorem 8(2) regime at p = 59 (q = 118, L(59) = 18 from Table 2, cited), exhibits valid sets of sizes 19 and 25, proves the unconditional upper bound M_4(118) <= 25 (all lifts) establishing M_4(118) = 25, and proves the odd-lift layer criterion. All 7 compared theorems use zero sorry, zero native_decide, and standard axioms only. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/arxiv-1903-01148-b14-asymmetric-code"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["cs.IT", "math.CO"]
+  msc2020: ["94B65", "94B60", "11B75"]
+
+sources:
+  - title: "A Counterexample to Xie and Luo's Tightness Conjecture for B1[4](2r) at r = 59 and Exact M4(118) = 25 (arXiv:1903.01148 v1)"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/arxiv-1903-01148-b14-asymmetric-code"
+    type: original-proof
+    location: "https://mathdiscoveries.org/results/arxiv-1903-01148-b14-asymmetric-code"
+    relationship: other
+    author_endorsement: participated
+    note: "Archive record and source claim ledger stating all 7 compared Lean 4 theorems, proved with standard axioms only, zero sorry in Solution.lean and the library (outside Challenge.lean's 7 intentional Comparator placeholders), and zero native_decide. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "Asymmetric Single Magnitude Four Error Correcting Codes"
+    authors:
+      - "Derong Xie"
+      - "Jinquan Luo"
+    id: "https://arxiv.org/abs/1903.01148v1"
+    type: paper
+    location: "https://arxiv.org/abs/1903.01148v1"
+    relationship: other
+    author_endorsement: n/a
+    note: "arXiv:1903.01148v1 (4 Mar 2019) read in full (B_4__2_kr_.tex): Section II B_1[4](q) definition, Section III M_4(2p) = M_4'(2p), Section V.2 Theorem 8(2), Table 2 entry at p = 59 (M_4(118) >= 18), and Section V tightness conjecture. This package refutes the Theorem 8(2) tightness conjecture as stated in that version."
+  - title: "Asymmetric Single Magnitude Four Error Correcting Codes"
+    authors:
+      - "Derong Xie"
+      - "Jinquan Luo"
+    id: "https://doi.org/10.1109/TIT.2020.2977625"
+    type: paper
+    location: "https://doi.org/10.1109/TIT.2020.2977625"
+    relationship: other
+    author_endorsement: n/a
+    note: "Published journal version in IEEE Transactions on Information Theory 66(9), 5322-5334 (September 2020), Zbl 1448.94280. Crossref DOI metadata only, paywalled full text not inspected; all claims refer to arXiv:1903.01148v1 only."
+  - title: "Further results on asymmetric single correcting codes of magnitude four"
+    authors:
+      - "Derong Xie"
+      - "Jinquan Luo"
+    id: "https://arxiv.org/abs/1905.02570v2"
+    type: paper
+    location: "https://arxiv.org/abs/1905.02570v2"
+    relationship: other
+    author_endorsement: n/a
+    note: "Follow-up paper by Xie and Luo (arXiv:1905.02570v2, 10 Aug 2019), read in part: abstract, Section IV, and summary; published in IEEE Trans. Inf. Theory 67(8):5079-5087, 2021, doi:10.1109/TIT.2021.3085754, Zbl 1486.94175. Studies B_1[4](2^a 3^b r) and refers to arXiv:1903.01148 for M_4(2r) without revising Theorem 8(2)."
+  - title: "New Results on Asymmetric Single Correcting Codes of Magnitude Four"
+    authors:
+      - "Derong Xie"
+      - "Jinquan Luo"
+    id: "https://doi.org/10.1109/TIT.2021.3085754"
+    type: paper
+    location: "https://doi.org/10.1109/TIT.2021.3085754"
+    relationship: other
+    author_endorsement: n/a
+    note: "Published journal version of arXiv:1905.02570 in IEEE Trans. Inf. Theory 67(8), 5079-5087 (2021), Zbl 1486.94175; listed separately so every DOI in .zenodo.json has a source row. Crossref DOI metadata only, paywalled full text not inspected; the arXiv:1905.02570v2 entry above records what was read."
+  - title: "New Results on Limited Magnitude Error Correcting Codes"
+    authors:
+      - "Zhiyu Yuan"
+      - "Tingting Chen"
+      - "Rongquan Feng"
+      - "Gennian Ge"
+    id: "https://arxiv.org/abs/2607.05026v1"
+    type: paper
+    location: "https://arxiv.org/abs/2607.05026v1"
+    relationship: other
+    author_endorsement: n/a
+    note: "Citing paper, read in part: abstract and Section I; cites Xie-Luo (2019, 2020) as background and studies B[0,3](n), B[0,6](q), and B[-4,4](2p) splitter sets."
+  - title: "Some New Results on Splitter Sets"
+    authors:
+      - "Zuo Ye"
+      - "Tao Zhang"
+      - "Xiande Zhang"
+      - "Gennian Ge"
+    id: "https://doi.org/10.1109/TIT.2019.2952370"
+    type: paper
+    location: "https://doi.org/10.1109/TIT.2019.2952370"
+    relationship: other
+    author_endorsement: n/a
+    note: "Background: IEEE Trans. Inf. Theory 66(5), 2765-2776 (2020); studies nonsingular B[-k_1, 4](p) splitter sets over prime modulus p and their Cayley-graph / independent-set connection. Preprint arXiv:1911.01722v1 (Ye, Zhang, Zhang and Ge, 2019) read in part: abstract, Sections I-II, Theorem III.3, and Section V."
+  - title: "On the existence and nonexistence of splitter sets"
+    authors:
+      - "Z. Yuan"
+      - "R. Feng"
+      - "G. Ge"
+    id: "https://arxiv.org/abs/2507.06578v1"
+    type: paper
+    location: "https://arxiv.org/abs/2507.06578v1"
+    relationship: background
+    author_endorsement: n/a
+    note: "Yuan, Feng and Ge (2025), arXiv:2507.06578v1: perfect and quasi-perfect splitter sets, cited as background only; read in part: abstract and Section I."
+  - title: "On the independence ratio of distance graphs"
+    authors:
+      - "J. M. Carraher"
+      - "D. Galvin"
+      - "S. G. Hartke"
+      - "A. J. Radcliffe"
+      - "D. Stolee"
+    id: "https://doi.org/10.1016/j.disc.2016.05.018"
+    type: paper
+    location: "https://doi.org/10.1016/j.disc.2016.05.018"
+    relationship: background
+    author_endorsement: n/a
+    note: "Carraher, Galvin, Hartke, Radcliffe and Stolee, arXiv:1401.7183v1 (2014); Discrete Math. 339(12), 3058-3072 (2016), doi:10.1016/j.disc.2016.05.018. Circulant-graph and distance-graph independence framework, read in part: abstract, Section 1, and Theorem 12 (Section 2), which records alpha({1, 2k}) = k/(2k + 1) (crediting Chang, Huang, and Zhu 1998 and Collins 1998), giving alpha({1, 8}) = 4/9 and thus |B| <= floor(58 * 4/9) = 25 for odd-only lifts in C_58(1, 8); cited as background only (our Lean proof of M_4(118) <= 25 handles arbitrary mixed-parity lifts and is independent of this source)."
+  - title: "Circular Chromatic Numbers and Fractional Chromatic Numbers of Distance Graphs"
+    authors:
+      - "G. J. Chang"
+      - "L. Huang"
+      - "X. Zhu"
+    id: "https://doi.org/10.1006/eujc.1997.0199"
+    type: paper
+    location: "https://doi.org/10.1006/eujc.1997.0199"
+    relationship: background
+    author_endorsement: n/a
+    note: "European J. Combin. 19(4), 423-431 (1998), doi:10.1006/eujc.1997.0199. Primary antecedent for alpha({1, 2k}) = k/(2k + 1) (giving alpha({1, 8}) = 4/9 and hence |B| <= 25 for odd-only lifts in C_58(1, 8)), cited indirectly via Carraher et al. (arXiv:1401.7183v1, Theorem 12); bibliographic metadata verified via Crossref DOI, paywalled full text not inspected. Our Lean proof of M_4(118) <= 25 (m4_118_upper_bound) covers unrestricted mixed-parity lifts and is independent of this source."
+  - title: "Circulants and Sequences"
+    authors:
+      - "K. L. Collins"
+    id: "https://doi.org/10.1137/S0895480193252136"
+    type: paper
+    location: "https://doi.org/10.1137/S0895480193252136"
+    relationship: background
+    author_endorsement: n/a
+    note: "SIAM J. Discrete Math. 11(2), 330-339 (1998), doi:10.1137/S0895480193252136. Primary antecedent for alpha({1, 2k}) = k/(2k + 1) (giving alpha({1, 8}) = 4/9 and hence |B| <= 25 for odd-only lifts in C_58(1, 8)), cited indirectly via Carraher et al. (arXiv:1401.7183v1, Theorem 12); bibliographic metadata verified via Crossref DOI, paywalled full text not inspected. Our Lean proof of M_4(118) <= 25 (m4_118_upper_bound) covers unrestricted mixed-parity lifts and is independent of this source."
+
+related_formalizations: []
+
+status:
+  scope: "Disproves the Section V tightness conjecture of arXiv:1903.01148v1 (Theorem 8(2) regime for maximal B_1[4](2p) asymmetric error-correcting sets), proves the unconditional exact value M_4(118) = 25 across all lifts, and proves the odd-lift circulant layer criterion (Lemma 4.1) in self-contained zero-Mathlib pure-kernel Lean 4 (v4.35.0). At p = 59 (q = 118, n = 29, t = 2, s = 22), Theorem 8(2) yields L(59) = 18 (the value 18 of the Theorems 3-8 bound at r = 59 is taken from the source's Table 2, cited, not formalized), explicit sets witness59_19 and witness59_25 achieve cardinalities 19 and 25, and m4_118_upper_bound proves B.length <= 25 for every B_1[4](118) set. All 7 compared declarations in Challenge.lean / Solution.lean / comparator.json are proved unconditionally with zero sorry in Solution.lean and the library (outside Challenge.lean's 7 intentional Comparator placeholders), zero native_decide, and standard axioms only."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: agent
+      framework: "AI systems"
+      models: []
+      tool_setup: "Role split: the human maintainer (Tyler B. Hughes) operated the automated workflow and curated the repository without manually authoring or refereeing proofs; autonomous AI systems handled mathematical discovery and Lean 4 formalization (authoring Challenge.lean, XieLuoB14AsymmetricCode/Defs.lean, Basic.lean, UpperBound.lean, Layers.lean, Sanity.lean, and Verify.lean), while the Lean 4 kernel (v4.35.0, via lake build and XieLuoB14AsymmetricCode/Verify.lean) performed mechanical proof checking. Raw prompt transcripts are not included in this archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "cloud and local machines"
+    - method: agent
+      framework: "AI systems (statement-fidelity audit)"
+      models: []
+      tool_setup: "Automated statement-fidelity and domain-modeling assessment checking all 7 compared theorem statements, 6 definitions, hypothesis-satisfiability witnesses, and arithmetic guards against the source claims; summarized in XieLuoB14AsymmetricCode/fidelity.json."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "local sandboxed seats"
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are unrecorded in this repository (models: []). No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "Subsets B of ZMod q are represented as duplicate-free lists B : List (Fin q) with B.Nodup included directly in IsB14Set (and explicitly assumed in odd_layer_criterion), so B.length equals the exact set cardinality |B| and modulo-q arithmetic on Fin q matches ZMod q identically. Primality is stated directly over Nat (IsPrime p := 2 <= p and only divisors 1 and p). Section V.2 p. 14 of arXiv:1903.01148v1 writes two purportedly equivalent congruences with b = p - 2: 4 * b^(t-1) * 3^s == 2 (mod 2p) and b^t * 3^s == 1 (mod p). At (p, n, t, s) = (59, 29, 2, 22), the first fails (4 * 57 * 3^22 == 116 != 2 (mod 118)) while the second holds (57^2 * 3^22 == 1 (mod 59)), matching Table 2; this formalization adopts the second congruence ((p - 2) ^ t * 3 ^ s) % p = 1, where under 5 <= p, p - 2 never truncates and equals -2 (mod p). Exponent layers A_0 and A_1 are represented as canonical duplicate-free lists oddLayer 0 B and oddLayer 1 B over Fin 29."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated statement-fidelity assessment)"
+  notes: "Checked via XieLuoB14AsymmetricCode/Verify.lean (7 compared theorems; Solution.lean and the library use zero sorry, zero native_decide, and standard axioms only, while Challenge.lean holds the 7 intentional Palomar Comparator sorry placeholders) and XieLuoB14AsymmetricCode/Sanity.lean (26 public tests covering all 6 definitions, Table 2 baselines, oddLayer calibration, and hypothesis-satisfiability witnesses). An automated statement-fidelity assessment mapped and compared all 7 formal Lean theorem statements and all 6 definitions against their informal mathematical statements; the pinned XieLuoB14AsymmetricCode/fidelity.json records the claim-mapping ledger, domain-modeling checks, hypothesis-satisfiability witness references, and footgun signoffs (internal auditor session entries and raw verdicts are omitted from the public export). No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "XieLuoB14AsymmetricCode"
+  theorems:
+    - name: "xie_luo_b14_thm8_tight_false"
+      informal: "The Xie-Luo tightness conjecture (arXiv:1903.01148v1, Section V) fails in the Theorem 8(2) regime for maximal B_1[4](2p) asymmetric error-correcting sets."
+    - name: "witness59_19_valid"
+      informal: "The explicit 19-element set witness59_19 is a valid B_1[4](118) set of cardinality 19, strictly exceeding the Theorem 8(2) bound L(59) = 18."
+    - name: "witness59_25_valid"
+      informal: "The explicit 25-element set witness59_25 is a valid B_1[4](118) set of cardinality 25, exceeding the Theorem 8(2) bound L(59) = 18 by 7."
+    - name: "prime59_satisfies_thm8_part2_hyps"
+      informal: "The prime p = 59 with (n, t, s) = (29, 2, 22) satisfies the adopted Theorem 8(2) specification ((p - 2)^t * 3^s == 1 (mod p)), matching Table 2 of arXiv:1903.01148v1 (the source's first displayed congruence 4*(p-2)^(t-1)*3^s == 2 (mod 2p) fails at p = 59 with 116 != 2 (mod 118))."
+    - name: "m4_118_upper_bound"
+      informal: "Every B_1[4](118) set B in Z_118 (allowing all lifts without parity restriction) has cardinality at most 25."
+    - name: "m4_118_exact"
+      informal: "Exact determination M_4(118) = 25: there exists a B_1[4](118) set of cardinality 25 and every B_1[4](118) set has cardinality at most 25."
+    - name: "odd_layer_criterion"
+      informal: "Odd-lift layer criterion (Lemma 4.1): for duplicate-free odd residues B mod 118 excluding 59, |B| = |A_0| + |A_1| and B is a B_1[4](118) set iff neither A_0 nor A_1 contains consecutive elements in Z_29 and A_0 is disjoint from A_1 and A_1 + 7."

@@ -1,0 +1,58 @@
+{
+  "title": "A Counterexample to Xie and Luo's Tightness Conjecture for B1[4](2r) at r = 59 and Exact M4(118) = 25 (arXiv:1903.01148 v1)",
+  "upload_type": "software",
+  "description": "Self-contained zero-Mathlib pure-kernel Lean 4 (v4.35.0) formalization disproving the Section V tightness conjecture of Derong Xie and Jinquan Luo (arXiv:1903.01148v1, 2019; published version IEEE Trans. Inf. Theory 66(9):5322-5334, 2020, Crossref DOI metadata only, paywalled full text not inspected) for Theorem 8(2) lower bounds on maximal B_1[4](2p) asymmetric single magnitude-four error-correcting sets, establishing the unconditional exact determination M_4(118) = 25 across all lifts, and proving the odd-lift circulant layer criterion (Lemma 4.1). Proves all 7 compared theorems in Solution.lean and the XieLuoB14AsymmetricCode library with zero sorry in Solution.lean and the library, zero native_decide, and standard axioms {propext, Classical.choice, Quot.sound} only: at p = 59 (q = 118, the first prime beyond the authors' r <= 53 search range), Theorem 8(2) gives L(59) = 18 (the value 18 of the Theorems 3-8 bound at r = 59 is taken from the source's Table 2, cited, not formalized), explicit sets witness59_19 and witness59_25 achieve cardinalities 19 and 25, and m4_118_upper_bound proves |B| <= 25 for every B_1[4](118) set. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/arxiv-1903-01148-b14-asymmetric-code",
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "Lean 4",
+    "coding theory",
+    "flash memory",
+    "asymmetric error-correcting codes",
+    "limited-magnitude errors",
+    "B1[4] sets",
+    "splitter sets"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/arxiv-1903-01148-b14-asymmetric-code",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.1109/TIT.2020.2977625",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1109/TIT.2021.3085754",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://doi.org/10.1109/TIT.2019.2952370",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/j.disc.2016.05.018",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1006/eujc.1997.0199",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1137/S0895480193252136",
+      "relation": "references",
+      "resource_type": "publication-article"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this Lean 4 formalization, please cite it as below."
+title: "A Counterexample to Xie and Luo's Tightness Conjecture for B1[4](2r) at r = 59 and Exact M4(118) = 25 (arXiv:1903.01148 v1)"
+type: software
+authors:
+  - family-names: Hughes
+    given-names: Tyler B.
+    orcid: "https://orcid.org/0000-0001-6221-9014"
+license: Apache-2.0
+url: "https://mathdiscoveries.org/results/arxiv-1903-01148-b14-asymmetric-code"
+# The IEEE Trans. Inf. Theory 66(9) 2020 version cited in the abstract:
+# Crossref DOI metadata only, paywalled full text not inspected.
+# All claims refer to arXiv:1903.01148v1 only.
+abstract: >-
+  Self-contained zero-Mathlib pure-kernel Lean 4 (v4.35.0) formalization
+  disproving the Section V tightness conjecture of Derong Xie and Jinquan Luo
+  (arXiv:1903.01148v1, 2019; published version IEEE Trans. Inf. Theory
+  66(9):5322-5334, 2020, Crossref DOI metadata only, paywalled full text not
+  inspected) for Theorem 8(2) lower bounds on maximal B_1[4](2p) asymmetric
+  single magnitude-four error-correcting sets, establishing the unconditional
+  exact value M_4(118) = 25 across all lifts, and proving the odd-lift layer
+  criterion (Lemma 4.1). Proves all 7 compared theorems in Solution.lean and
+  the XieLuoB14AsymmetricCode library with zero sorry in Solution.lean and the
+  library, zero native_decide, and standard axioms {propext, Classical.choice,
+  Quot.sound} only. Generated and checked by AI systems. No human mathematician
+  has yet refereed the proof.

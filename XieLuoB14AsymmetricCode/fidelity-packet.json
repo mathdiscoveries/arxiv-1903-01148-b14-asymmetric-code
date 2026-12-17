@@ -1,0 +1,168 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "XieLuoB14AsymmetricCode.IsB14Set",
+      "type": "(q : Nat) → List (Fin q) → Prop",
+      "value": "fun (q : Nat) (B : List (Fin q)) =>\n  B.Nodup ∧\n    (∀ (b : Fin q), b ∈ B → ∀ (e : Fin 4), (↑e + 1) * ↑b % q ≠ 0) ∧\n      ∀ (b₁ : Fin q),\n        b₁ ∈ B →\n          ∀ (b₂ : Fin q), b₂ ∈ B → ∀ (e₁ e₂ : Fin 4), (↑e₁ + 1) * ↑b₁ % q = (↑e₂ + 1) * ↑b₂ % q → b₁ = b₂ ∧ e₁ = e₂",
+      "value_typed": "fun (q : Nat) (B : List (Fin q)) =>\n  B.Nodup ∧\n    (∀ (b : Fin q), b ∈ B → ∀ (e : Fin 4), ((↑e : Nat) + 1) * (↑b : Nat) % q ≠ 0) ∧\n      ∀ (b₁ : Fin q),\n        b₁ ∈ B →\n          ∀ (b₂ : Fin q),\n            b₂ ∈ B →\n              ∀ (e₁ e₂ : Fin 4),\n                ((↑e₁ : Nat) + 1) * (↑b₁ : Nat) % q = ((↑e₂ : Nat) + 1) * (↑b₂ : Nat) % q → b₁ = b₂ ∧ e₁ = e₂"
+    },
+    {
+      "kind": "def",
+      "name": "XieLuoB14AsymmetricCode.IsPrime",
+      "type": "Nat → Prop",
+      "value": "fun (p : Nat) => 2 ≤ p ∧ ∀ (d : Nat), d ∣ p → d = 1 ∨ d = p"
+    },
+    {
+      "kind": "def",
+      "name": "XieLuoB14AsymmetricCode.oddLayer",
+      "type": "Fin 2 → List (Fin 118) → List (Fin 29)",
+      "value": "fun (eps : Fin 2) (B : List (Fin 118)) =>\n  List.filter (fun (a : Fin 29) => B.any fun (b : Fin 118) => ↑b % 59 == 2 ^ ↑eps * 3 ^ ↑a % 59) (List.finRange 29)",
+      "value_typed": "fun (eps : Fin 2) (B : List (Fin 118)) =>\n  List.filter (fun (a : Fin 29) => B.any fun (b : Fin 118) => (↑b : Nat) % 59 == 2 ^ (↑eps : Nat) * 3 ^ (↑a : Nat) % 59)\n    (List.finRange 29)"
+    },
+    {
+      "equations": [
+        {
+          "name": "XieLuoB14AsymmetricCode.witness59_19.eq_1",
+          "statement": "XieLuoB14AsymmetricCode.witness59_19 = [9, 13, 15, 17, 19, 21, 23, 25, 29, 31, 33, 35, 43, 53, 55, 61, 67, 71, 73]"
+        }
+      ],
+      "kind": "def",
+      "name": "XieLuoB14AsymmetricCode.witness59_19",
+      "type": "List (Fin 118)",
+      "value": "[9, 13, 15, 17, 19, 21, 23, 25, 29, 31, 33, 35, 43, 53, 55, 61, 67, 71, 73]"
+    },
+    {
+      "kind": "def",
+      "name": "XieLuoB14AsymmetricCode.witness59_25",
+      "type": "List (Fin 118)",
+      "value": "[3, 5, 7, 11, 13, 19, 23, 27, 37, 45, 49, 53, 55, 61, 71, 75, 77, 79, 87, 89, 93, 101, 103, 109, 117]"
+    },
+    {
+      "kind": "def",
+      "name": "XieLuoB14AsymmetricCode.xieLuoThm8Part2Bound",
+      "type": "Nat → Nat → Nat → Nat → Nat",
+      "value": "fun (p n t s : Nat) =>\n  have lam := (p - 1) / (n * t);\n  if s = 0 then lam * ((n - 1) * t) / 2\n  else if s % 2 = 1 then lam * ((n - 1) * (t - 1) + s + 1) / 2 else lam * ((n - 1) * (t - 1) + (n - s) + 1) / 2"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "XieLuoB14AsymmetricCode.IsB14Set",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "kind": "modulo_operator"
+    },
+    {
+      "declaration": "XieLuoB14AsymmetricCode.oddLayer",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "kind": "modulo_operator"
+    },
+    {
+      "declaration": "XieLuoB14AsymmetricCode.odd_layer_criterion",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "kind": "modulo_operator"
+    },
+    {
+      "declaration": "XieLuoB14AsymmetricCode.prime59_satisfies_thm8_part2_hyps",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "kind": "modulo_operator"
+    },
+    {
+      "declaration": "XieLuoB14AsymmetricCode.prime59_satisfies_thm8_part2_hyps",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "XieLuoB14AsymmetricCode.xieLuoThm8Part2Bound",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "XieLuoB14AsymmetricCode.xieLuoThm8Part2Bound",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "kind": "modulo_operator"
+    },
+    {
+      "declaration": "XieLuoB14AsymmetricCode.xieLuoThm8Part2Bound",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "XieLuoB14AsymmetricCode.xie_luo_b14_thm8_tight_false",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "kind": "modulo_operator"
+    },
+    {
+      "declaration": "XieLuoB14AsymmetricCode.xie_luo_b14_thm8_tight_false",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "XieLuoB14AsymmetricCode.m4_118_exact",
+      "statement": "(∃ (B : List (Fin 118)), XieLuoB14AsymmetricCode.IsB14Set 118 B ∧ B.length = 25) ∧ ∀ (B : List (Fin 118)), XieLuoB14AsymmetricCode.IsB14Set 118 B → B.length ≤ 25",
+      "statement_sha256": "9fc3c1ce6f91cf3b09635bb543b01c4a39227e1997e39a6aa6ad202670a40311"
+    },
+    {
+      "name": "XieLuoB14AsymmetricCode.m4_118_upper_bound",
+      "statement": "∀ (B : List (Fin 118)), XieLuoB14AsymmetricCode.IsB14Set 118 B → B.length ≤ 25",
+      "statement_sha256": "54885abf7e0b09e4449c208e2e2b106160f9013b395635d1dcd8f324819870ba"
+    },
+    {
+      "name": "XieLuoB14AsymmetricCode.odd_layer_criterion",
+      "statement": "∀ (B : List (Fin 118)),\n  B.Nodup →\n    (∀ (b : Fin 118), b ∈ B → ↑b % 2 = 1 ∧ ↑b ≠ 59) →\n      have A0 := XieLuoB14AsymmetricCode.oddLayer 0 B;\n      have A1 := XieLuoB14AsymmetricCode.oddLayer 1 B;\n      B.length = A0.length + A1.length ∧ (XieLuoB14AsymmetricCode.IsB14Set 118 B ↔ ((∀ (a : Fin 29), a ∈ A0 → ¬a + 1 ∈ A0) ∧ ∀ (a : Fin 29), a ∈ A1 → ¬a + 1 ∈ A1) ∧ (∀ (a : Fin 29), a ∈ A0 → ¬a ∈ A1) ∧ ∀ (a : Fin 29), a ∈ A1 → ¬a + 7 ∈ A0)",
+      "statement_sha256": "a845f9ed5df760b53135caecccbdc5485b699e425405ab1aefe9dfdb710f8808",
+      "statement_typed": "∀ (B : List (Fin 118)),\n  B.Nodup →\n    (∀ (b : Fin 118), b ∈ B → (↑b : Nat) % 2 = 1 ∧ (↑b : Nat) ≠ 59) →\n      have A0 := XieLuoB14AsymmetricCode.oddLayer 0 B;\n      have A1 := XieLuoB14AsymmetricCode.oddLayer 1 B;\n      B.length = A0.length + A1.length ∧ (XieLuoB14AsymmetricCode.IsB14Set 118 B ↔ ((∀ (a : Fin 29), a ∈ A0 → ¬a + 1 ∈ A0) ∧ ∀ (a : Fin 29), a ∈ A1 → ¬a + 1 ∈ A1) ∧ (∀ (a : Fin 29), a ∈ A0 → ¬a ∈ A1) ∧ ∀ (a : Fin 29), a ∈ A1 → ¬a + 7 ∈ A0)"
+    },
+    {
+      "name": "XieLuoB14AsymmetricCode.prime59_satisfies_thm8_part2_hyps",
+      "statement": "XieLuoB14AsymmetricCode.IsPrime 59 ∧ 5 ≤ 59 ∧ 0 < 29 ∧ 29 % 2 = 1 ∧ (3 ^ 29 % 59 = 1 ∧ ∀ (k : Nat), 0 < k → k < 29 → 3 ^ k % 59 ≠ 1) ∧ (∀ (k : Nat), 3 ^ k % 59 ≠ 2) ∧ 0 < 2 ∧ 2 % 2 = 0 ∧ ((∃ (k : Nat), 2 ^ 2 % 59 = 3 ^ k % 59) ∧ ∀ (j : Nat), 0 < j → j < 2 → ∀ (k : Nat), 2 ^ j % 59 ≠ 3 ^ k % 59) ∧ 22 < 29 ∧ (59 - 2) ^ 2 * 3 ^ 22 % 59 = 1",
+      "statement_sha256": "f8d9f0952c2e01289fe8867262c6aad367a6193012bd1080841c5bea3c72e971"
+    },
+    {
+      "name": "XieLuoB14AsymmetricCode.witness59_19_valid",
+      "statement": "XieLuoB14AsymmetricCode.IsB14Set 118 XieLuoB14AsymmetricCode.witness59_19 ∧ XieLuoB14AsymmetricCode.witness59_19.length = 19 ∧ XieLuoB14AsymmetricCode.xieLuoThm8Part2Bound 59 29 2 22 = 18",
+      "statement_sha256": "02a694a54c535d610b00a4984e81a0918911238c9404ec5db4eb2dfe614a4520"
+    },
+    {
+      "name": "XieLuoB14AsymmetricCode.witness59_25_valid",
+      "statement": "XieLuoB14AsymmetricCode.IsB14Set 118 XieLuoB14AsymmetricCode.witness59_25 ∧ XieLuoB14AsymmetricCode.witness59_25.length = 25 ∧ XieLuoB14AsymmetricCode.xieLuoThm8Part2Bound 59 29 2 22 = 18",
+      "statement_sha256": "5be59cb6a09343afa35472525b19b5a5a85f828f4015628543f161dfb971b8e4"
+    },
+    {
+      "name": "XieLuoB14AsymmetricCode.xie_luo_b14_thm8_tight_false",
+      "statement": "¬∀ (p : Nat), XieLuoB14AsymmetricCode.IsPrime p → 5 ≤ p → ∀ (n t s : Nat), 0 < n → n % 2 = 1 → (3 ^ n % p = 1 ∧ ∀ (k : Nat), 0 < k → k < n → 3 ^ k % p ≠ 1) → (∀ (k : Nat), 3 ^ k % p ≠ 2) → 0 < t → t % 2 = 0 → ((∃ (k : Nat), 2 ^ t % p = 3 ^ k % p) ∧ ∀ (j : Nat), 0 < j → j < t → ∀ (k : Nat), 2 ^ j % p ≠ 3 ^ k % p) → s < n → (p - 2) ^ t * 3 ^ s % p = 1 → ∀ (B : List (Fin (2 * p))), XieLuoB14AsymmetricCode.IsB14Set (2 * p) B → B.length ≤ XieLuoB14AsymmetricCode.xieLuoThm8Part2Bound p n t s",
+      "statement_sha256": "12dedbbb3e01a64d615144536765a2c67489f200a430c1b3ba7240df0ad5136e"
+    }
+  ]
+}

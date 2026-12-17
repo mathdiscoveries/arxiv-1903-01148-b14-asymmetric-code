@@ -1,0 +1,1157 @@
+{
+  "status": "PASS",
+  "verify_file": "XieLuoB14AsymmetricCode/Verify.lean",
+  "print_axioms_statements": 7,
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "XieLuoB14AsymmetricCode.IsB14Set",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "XieLuoB14AsymmetricCode.oddLayer",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "XieLuoB14AsymmetricCode.odd_layer_criterion",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "XieLuoB14AsymmetricCode.prime59_satisfies_thm8_part2_hyps",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 114,
+      "kind": "nat_truncating_sub",
+      "declaration": "XieLuoB14AsymmetricCode.prime59_satisfies_thm8_part2_hyps",
+      "snippet": "22 < 29 ∧ ((59 - 2) ^ 2 * 3 ^ 22) % 59 = 1",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 42,
+      "kind": "division_operator",
+      "declaration": "XieLuoB14AsymmetricCode.xieLuoThm8Part2Bound",
+      "snippet": "let lam := (p - 1) / (n * t)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "XieLuoB14AsymmetricCode.xieLuoThm8Part2Bound",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 42,
+      "kind": "nat_truncating_sub",
+      "declaration": "XieLuoB14AsymmetricCode.xieLuoThm8Part2Bound",
+      "snippet": "let lam := (p - 1) / (n * t)",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "XieLuoB14AsymmetricCode.xie_luo_b14_thm8_tight_false",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 81,
+      "kind": "nat_truncating_sub",
+      "declaration": "XieLuoB14AsymmetricCode.xie_luo_b14_thm8_tight_false",
+      "snippet": "(_hs_eq : ((p - 2) ^ t * 3 ^ s) % p = 1)",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 7,
+    "exact_lean_claims": 7,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 7,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "target": "XieLuoB14AsymmetricCode",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "XieLuoB14AsymmetricCode/Sanity.lean",
+  "source_files": 7,
+  "sources_sha256": "ee92d6c116f90e121fd4b375f8a200200eb7b7d299fdd791ad7ac82a54fa4ad3",
+  "per_file_sha256": {
+    "XieLuoB14AsymmetricCode.lean": "d9deda45cc38df3083f620fa98d40615ca950a3c59227e78196d64520ba0d00a",
+    "XieLuoB14AsymmetricCode/Basic.lean": "f6f4771e55bd0b23892eefe94eaecf327141de6b8ce8545a48904835bb7e727e",
+    "XieLuoB14AsymmetricCode/Defs.lean": "180e939ce3715d17bc3d3d7a6d76e56effd1d0bc3fd119b851247db77e8c9bc8",
+    "XieLuoB14AsymmetricCode/Layers.lean": "bf90a817c7bbe9c00e177e481e0510a9896a99e973d8764ebee6435fcd00a394",
+    "XieLuoB14AsymmetricCode/Sanity.lean": "89881047f71750391bf755782dd1b657930c421aeb22d35796fbdafa00883185",
+    "XieLuoB14AsymmetricCode/UpperBound.lean": "7a3349284d5d5c5567bb876b4355e40fd6feab187ec30a4c8eb4896d8f887a1d",
+    "XieLuoB14AsymmetricCode/Verify.lean": "76cadf42be5fcd55a3b5427c2f87a2db823a9532485dd0e6c6d52d80bcf99fae"
+  },
+  "inputs_sha256": {
+    "XieLuoB14AsymmetricCode/Verify.lean": "76cadf42be5fcd55a3b5427c2f87a2db823a9532485dd0e6c6d52d80bcf99fae",
+    "XieLuoB14AsymmetricCode.lean": "d9deda45cc38df3083f620fa98d40615ca950a3c59227e78196d64520ba0d00a",
+    "XieLuoB14AsymmetricCode/Basic.lean": "f6f4771e55bd0b23892eefe94eaecf327141de6b8ce8545a48904835bb7e727e",
+    "XieLuoB14AsymmetricCode/Defs.lean": "180e939ce3715d17bc3d3d7a6d76e56effd1d0bc3fd119b851247db77e8c9bc8",
+    "XieLuoB14AsymmetricCode/Layers.lean": "bf90a817c7bbe9c00e177e481e0510a9896a99e973d8764ebee6435fcd00a394",
+    "XieLuoB14AsymmetricCode/UpperBound.lean": "7a3349284d5d5c5567bb876b4355e40fd6feab187ec30a4c8eb4896d8f887a1d",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "38f397a762e6745ae8f32b3e2834d1e6d44f8d760e57b5754e9bae87699b76ad"
+  },
+  "per_file_code_signatures": {
+    "XieLuoB14AsymmetricCode.lean": {
+      "code_sha256": "6e44cf926b2355330c8c1dfd7f02de1ae334854e3b08782eaecbf5d56e336934",
+      "code_lines": 5,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XieLuoB14AsymmetricCode/Basic.lean": {
+      "code_sha256": "4a90d7a70b0083666be6d1decc2ce6ae95c84a5b22b6605aa5dbdb27c5089344",
+      "code_lines": 168,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ],
+        [
+          118,
+          false,
+          "decl_doc"
+        ],
+        [
+          136,
+          false,
+          "decl_doc"
+        ],
+        [
+          141,
+          false,
+          "decl_doc"
+        ],
+        [
+          146,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XieLuoB14AsymmetricCode/Defs.lean": {
+      "code_sha256": "db5fa96f4bf4b027202ab173acf97787bd3634ea6266affb2c1dd903657efcac",
+      "code_lines": 27,
+      "doc_slots": [
+        [
+          1,
+          false,
+          "mod_doc"
+        ],
+        [
+          3,
+          false,
+          "decl_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XieLuoB14AsymmetricCode/Layers.lean": {
+      "code_sha256": "471f16fa6d98635536764bca6a1e0b6939e1decd5ae3e1aacc287b64986c0491",
+      "code_lines": 394,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          180,
+          false,
+          "mod_doc"
+        ],
+        [
+          279,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XieLuoB14AsymmetricCode/Sanity.lean": {
+      "code_sha256": "ccd832fe133c7d8e04f01c12494c02c187de53a83aa58a58ed8a8e223e93e1b1",
+      "code_lines": 125,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          51,
+          false,
+          "mod_doc"
+        ],
+        [
+          70,
+          false,
+          "mod_doc"
+        ],
+        [
+          70,
+          false,
+          "decl_doc"
+        ],
+        [
+          72,
+          false,
+          "decl_doc"
+        ],
+        [
+          74,
+          false,
+          "decl_doc"
+        ],
+        [
+          76,
+          false,
+          "decl_doc"
+        ],
+        [
+          90,
+          false,
+          "decl_doc"
+        ],
+        [
+          93,
+          false,
+          "decl_doc"
+        ],
+        [
+          99,
+          false,
+          "decl_doc"
+        ],
+        [
+          103,
+          false,
+          "mod_doc"
+        ],
+        [
+          103,
+          false,
+          "decl_doc"
+        ],
+        [
+          104,
+          false,
+          "decl_doc"
+        ],
+        [
+          105,
+          false,
+          "decl_doc"
+        ],
+        [
+          106,
+          false,
+          "decl_doc"
+        ],
+        [
+          107,
+          false,
+          "decl_doc"
+        ],
+        [
+          108,
+          false,
+          "decl_doc"
+        ],
+        [
+          109,
+          false,
+          "mod_doc"
+        ],
+        [
+          113,
+          false,
+          "mod_doc"
+        ],
+        [
+          113,
+          false,
+          "decl_doc"
+        ],
+        [
+          114,
+          false,
+          "decl_doc"
+        ],
+        [
+          115,
+          false,
+          "decl_doc"
+        ],
+        [
+          116,
+          false,
+          "decl_doc"
+        ],
+        [
+          118,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XieLuoB14AsymmetricCode/UpperBound.lean": {
+      "code_sha256": "a38b7a9b84b49288bcdb0cfdeb363cbb992ba1bf29095d982f368f38c2fe1e39",
+      "code_lines": 540,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          108,
+          false,
+          "mod_doc"
+        ],
+        [
+          152,
+          false,
+          "mod_doc"
+        ],
+        [
+          231,
+          false,
+          "mod_doc"
+        ],
+        [
+          505,
+          false,
+          "decl_doc"
+        ],
+        [
+          535,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XieLuoB14AsymmetricCode/Verify.lean": {
+      "code_sha256": "8b72703b6488f5139e5e349d79a492d53a15779da5a025c5637368b9420b18f8",
+      "code_lines": 9,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "38f397a762e6745ae8f32b3e2834d1e6d44f8d760e57b5754e9bae87699b76ad",
+    "lakefile.toml": "4fd033f3abe8d3bec8779e26b94773b2a57db2a610cdbc0b56924c3b4e8dc710"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "XieLuoB14AsymmetricCode.Sanity.bound_p59_even_s",
+      "XieLuoB14AsymmetricCode.Sanity.m4_118_upper_bound_nonvacuous",
+      "XieLuoB14AsymmetricCode.Sanity.witness59_25_mem_117",
+      "XieLuoB14AsymmetricCode.Sanity.table2_p11_isB14",
+      "XieLuoB14AsymmetricCode.Sanity.table2_p13_isB14",
+      "XieLuoB14AsymmetricCode.Sanity.not_isPrime_9",
+      "XieLuoB14AsymmetricCode.Sanity.not_isB14_collision",
+      "XieLuoB14AsymmetricCode.Sanity.table2_p59_isB14",
+      "XieLuoB14AsymmetricCode.Sanity.bound_p13_even_s",
+      "XieLuoB14AsymmetricCode.Sanity.oddLayer_witness59_25_len",
+      "XieLuoB14AsymmetricCode.Sanity.odd_layer_criterion_nonvacuous",
+      "XieLuoB14AsymmetricCode.Sanity.sanity11_isB14",
+      "XieLuoB14AsymmetricCode.Sanity.witness59_25_not_mem_59",
+      "XieLuoB14AsymmetricCode.Sanity.bound_p83_odd_s",
+      "XieLuoB14AsymmetricCode.Sanity.witness59_19_mem_9",
+      "XieLuoB14AsymmetricCode.Sanity.not_isB14_zero_syndrome",
+      "XieLuoB14AsymmetricCode.Sanity.oddLayer_witness59_19_mem_1_0",
+      "XieLuoB14AsymmetricCode.Sanity.oddLayer_witness59_19_mem_0_2",
+      "XieLuoB14AsymmetricCode.Sanity.not_isB14_duplicate",
+      "XieLuoB14AsymmetricCode.Sanity.not_isPrime_1",
+      "XieLuoB14AsymmetricCode.Sanity.isPrime_11",
+      "XieLuoB14AsymmetricCode.Sanity.bound_p59_ne_19",
+      "XieLuoB14AsymmetricCode.Sanity.oddLayer_witness59_19_not_mem_0_0",
+      "XieLuoB14AsymmetricCode.Sanity.bound_p11_odd_s",
+      "XieLuoB14AsymmetricCode.Sanity.witness59_19_not_mem_59",
+      "XieLuoB14AsymmetricCode.Sanity.bound_zero_s_branch"
+    ],
+    "nonvacuous_witnesses": 2,
+    "positive_tests": 15,
+    "negative_tests": 9,
+    "errors": []
+  },
+  "declarations_verified": 7,
+  "axioms_stdout_sha256": "96253936177e86fbb01dab82885a9812f3dba2a7d6de203e43b522a94cb4de6c",
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "XieLuoB14AsymmetricCode.xie_luo_b14_thm8_tight_false": "Not   (∀ (p : Nat),     XieLuoB14AsymmetricCode.IsPrime p →       instLENat.le 5 p →         ∀ (n t s : Nat),           instLTNat.lt 0 n →             Eq (instHMod.hMod n 2) 1 →               And (Eq (instHMod.hMod (instHPow.hPow 3 n) p) 1)                   (∀ (k : Nat), instLTNat.lt 0 k → instLTNat.lt k n → Ne (instHMod.hMod (instHPow.hPow 3 k) p) 1) →                 (∀ (k : Nat), Ne (instHMod.hMod (instHPow.hPow 3 k) p) 2) →                   instLTNat.lt 0 t →                     Eq (instHMod.hMod t 2) 0 →                       And                           (Exists fun k =>                             Eq (instHMod.hMod (instHPow.hPow 2 t) p) (instHMod.hMod (instHPow.hPow 3 k) p))                           (∀ (j : Nat),                             instLTNat.lt 0 j →                               instLTNat.lt j t →                                 ∀ (k : Nat),                                   Ne (instHMod.hMod (instHPow.hPow 2 j) p) (instHMod.hMod (instHPow.hPow 3 k) p)) →                         instLTNat.lt s n →                           Eq (instHMod.hMod (instHMul.hMul (instHPow.hPow (instHSub.hSub p 2) t) (instHPow.hPow 3 s)) p)                               1 →                             ∀ (B : List (Fin (instHMul.hMul 2 p))),                               XieLuoB14AsymmetricCode.IsB14Set (instHMul.hMul 2 p) B →                                 instLENat.le B.length (XieLuoB14AsymmetricCode.xieLuoThm8Part2Bound p n t s))",
+      "XieLuoB14AsymmetricCode.witness59_19_valid": "And (XieLuoB14AsymmetricCode.IsB14Set 118 XieLuoB14AsymmetricCode.witness59_19)   (And (Eq XieLuoB14AsymmetricCode.witness59_19.length 19)     (Eq (XieLuoB14AsymmetricCode.xieLuoThm8Part2Bound 59 29 2 22) 18))",
+      "XieLuoB14AsymmetricCode.witness59_25_valid": "And (XieLuoB14AsymmetricCode.IsB14Set 118 XieLuoB14AsymmetricCode.witness59_25)   (And (Eq XieLuoB14AsymmetricCode.witness59_25.length 25)     (Eq (XieLuoB14AsymmetricCode.xieLuoThm8Part2Bound 59 29 2 22) 18))",
+      "XieLuoB14AsymmetricCode.prime59_satisfies_thm8_part2_hyps": "And (XieLuoB14AsymmetricCode.IsPrime 59)   (And (instLENat.le 5 59)     (And (instLTNat.lt 0 29)       (And (Eq (instHMod.hMod 29 2) 1)         (And           (And (Eq (instHMod.hMod (instHPow.hPow 3 29) 59) 1)             (∀ (k : Nat), instLTNat.lt 0 k → instLTNat.lt k 29 → Ne (instHMod.hMod (instHPow.hPow 3 k) 59) 1))           (And (∀ (k : Nat), Ne (instHMod.hMod (instHPow.hPow 3 k) 59) 2)             (And (instLTNat.lt 0 2)               (And (Eq (instHMod.hMod 2 2) 0)                 (And                   (And                     (Exists fun k => Eq (instHMod.hMod (instHPow.hPow 2 2) 59) (instHMod.hMod (instHPow.hPow 3 k) 59))                     (∀ (j : Nat),                       instLTNat.lt 0 j →                         instLTNat.lt j 2 →                           ∀ (k : Nat),                             Ne (instHMod.hMod (instHPow.hPow 2 j) 59) (instHMod.hMod (instHPow.hPow 3 k) 59)))                   (And (instLTNat.lt 22 29)                     (Eq (instHMod.hMod (instHMul.hMul (instHPow.hPow (instHSub.hSub 59 2) 2) (instHPow.hPow 3 22)) 59)                       1))))))))))",
+      "XieLuoB14AsymmetricCode.m4_118_upper_bound": "∀ (B : List (Fin 118)), XieLuoB14AsymmetricCode.IsB14Set 118 B → instLENat.le B.length 25",
+      "XieLuoB14AsymmetricCode.m4_118_exact": "And (Exists fun B => And (XieLuoB14AsymmetricCode.IsB14Set 118 B) (Eq B.length 25))   (∀ (B : List (Fin 118)), XieLuoB14AsymmetricCode.IsB14Set 118 B → instLENat.le B.length 25)",
+      "XieLuoB14AsymmetricCode.odd_layer_criterion": "∀ (B : List (Fin 118)),   B.Nodup →     (∀ (b : Fin 118), List.instMembership.mem B b → And (Eq (instHMod.hMod b.val 2) 1) (Ne b.val 59)) →       have A0 := XieLuoB14AsymmetricCode.oddLayer 0 B;       have A1 := XieLuoB14AsymmetricCode.oddLayer 1 B;       And (Eq B.length (instHAdd.hAdd A0.length A1.length))         (Iff (XieLuoB14AsymmetricCode.IsB14Set 118 B)           (And             (And (∀ (a : Fin 29), List.instMembership.mem A0 a → Not (List.instMembership.mem A0 (instHAdd.hAdd a 1)))               (∀ (a : Fin 29), List.instMembership.mem A1 a → Not (List.instMembership.mem A1 (instHAdd.hAdd a 1))))             (And (∀ (a : Fin 29), List.instMembership.mem A0 a → Not (List.instMembership.mem A1 a))               (∀ (a : Fin 29), List.instMembership.mem A1 a → Not (List.instMembership.mem A0 (instHAdd.hAdd a 7))))))"
+    },
+    "verify_axiom_queries_count": 7,
+    "trusted_definition_surface": [
+      "XieLuoB14AsymmetricCode.IsB14Set (XieLuoB14AsymmetricCode.Defs)",
+      "XieLuoB14AsymmetricCode.IsPrime (XieLuoB14AsymmetricCode.Defs)",
+      "XieLuoB14AsymmetricCode.oddLayer (XieLuoB14AsymmetricCode.Defs)",
+      "XieLuoB14AsymmetricCode.witness59_19 (XieLuoB14AsymmetricCode.Defs)",
+      "XieLuoB14AsymmetricCode.witness59_19._proof_1 (XieLuoB14AsymmetricCode.Defs)",
+      "XieLuoB14AsymmetricCode.witness59_25 (XieLuoB14AsymmetricCode.Defs)",
+      "XieLuoB14AsymmetricCode.xieLuoThm8Part2Bound (XieLuoB14AsymmetricCode.Defs)"
+    ],
+    "custom_definition_count": 7,
+    "spec_comparator_checked": 13,
+    "spec_comparator_theorems_checked": 7,
+    "spec_comparator_definitions_checked": 6,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "XieLuoB14AsymmetricCode.xie_luo_b14_thm8_tight_false": "¬∀ (p : Nat), XieLuoB14AsymmetricCode.IsPrime p → 5 ≤ p → ∀ (n t s : Nat), 0 < n → n % 2 = 1 → (3 ^ n % p = 1 ∧ ∀ (k : Nat), 0 < k → k < n → 3 ^ k % p ≠ 1) → (∀ (k : Nat), 3 ^ k % p ≠ 2) → 0 < t → t % 2 = 0 → ((∃ (k : Nat), 2 ^ t % p = 3 ^ k % p) ∧ ∀ (j : Nat), 0 < j → j < t → ∀ (k : Nat), 2 ^ j % p ≠ 3 ^ k % p) → s < n → (p - 2) ^ t * 3 ^ s % p = 1 → ∀ (B : List (Fin (2 * p))), XieLuoB14AsymmetricCode.IsB14Set (2 * p) B → B.length ≤ XieLuoB14AsymmetricCode.xieLuoThm8Part2Bound p n t s",
+      "XieLuoB14AsymmetricCode.witness59_19_valid": "XieLuoB14AsymmetricCode.IsB14Set 118 XieLuoB14AsymmetricCode.witness59_19 ∧ XieLuoB14AsymmetricCode.witness59_19.length = 19 ∧ XieLuoB14AsymmetricCode.xieLuoThm8Part2Bound 59 29 2 22 = 18",
+      "XieLuoB14AsymmetricCode.witness59_25_valid": "XieLuoB14AsymmetricCode.IsB14Set 118 XieLuoB14AsymmetricCode.witness59_25 ∧ XieLuoB14AsymmetricCode.witness59_25.length = 25 ∧ XieLuoB14AsymmetricCode.xieLuoThm8Part2Bound 59 29 2 22 = 18",
+      "XieLuoB14AsymmetricCode.prime59_satisfies_thm8_part2_hyps": "XieLuoB14AsymmetricCode.IsPrime 59 ∧ 5 ≤ 59 ∧ 0 < 29 ∧ 29 % 2 = 1 ∧ (3 ^ 29 % 59 = 1 ∧ ∀ (k : Nat), 0 < k → k < 29 → 3 ^ k % 59 ≠ 1) ∧ (∀ (k : Nat), 3 ^ k % 59 ≠ 2) ∧ 0 < 2 ∧ 2 % 2 = 0 ∧ ((∃ (k : Nat), 2 ^ 2 % 59 = 3 ^ k % 59) ∧ ∀ (j : Nat), 0 < j → j < 2 → ∀ (k : Nat), 2 ^ j % 59 ≠ 3 ^ k % 59) ∧ 22 < 29 ∧ (59 - 2) ^ 2 * 3 ^ 22 % 59 = 1",
+      "XieLuoB14AsymmetricCode.m4_118_upper_bound": "∀ (B : List (Fin 118)), XieLuoB14AsymmetricCode.IsB14Set 118 B → B.length ≤ 25",
+      "XieLuoB14AsymmetricCode.m4_118_exact": "(∃ (B : List (Fin 118)), XieLuoB14AsymmetricCode.IsB14Set 118 B ∧ B.length = 25) ∧ ∀ (B : List (Fin 118)), XieLuoB14AsymmetricCode.IsB14Set 118 B → B.length ≤ 25",
+      "XieLuoB14AsymmetricCode.odd_layer_criterion": "∀ (B : List (Fin 118)),\n  B.Nodup →\n    (∀ (b : Fin 118), b ∈ B → ↑b % 2 = 1 ∧ ↑b ≠ 59) →\n      have A0 := XieLuoB14AsymmetricCode.oddLayer 0 B;\n      have A1 := XieLuoB14AsymmetricCode.oddLayer 1 B;\n      B.length = A0.length + A1.length ∧ (XieLuoB14AsymmetricCode.IsB14Set 118 B ↔ ((∀ (a : Fin 29), a ∈ A0 → ¬a + 1 ∈ A0) ∧ ∀ (a : Fin 29), a ∈ A1 → ¬a + 1 ∈ A1) ∧ (∀ (a : Fin 29), a ∈ A0 → ¬a ∈ A1) ∧ ∀ (a : Fin 29), a ∈ A1 → ¬a + 7 ∈ A0)"
+    },
+    "statement_sha256": {
+      "XieLuoB14AsymmetricCode.xie_luo_b14_thm8_tight_false": "12dedbbb3e01a64d615144536765a2c67489f200a430c1b3ba7240df0ad5136e",
+      "XieLuoB14AsymmetricCode.witness59_19_valid": "02a694a54c535d610b00a4984e81a0918911238c9404ec5db4eb2dfe614a4520",
+      "XieLuoB14AsymmetricCode.witness59_25_valid": "5be59cb6a09343afa35472525b19b5a5a85f828f4015628543f161dfb971b8e4",
+      "XieLuoB14AsymmetricCode.prime59_satisfies_thm8_part2_hyps": "f8d9f0952c2e01289fe8867262c6aad367a6193012bd1080841c5bea3c72e971",
+      "XieLuoB14AsymmetricCode.m4_118_upper_bound": "54885abf7e0b09e4449c208e2e2b106160f9013b395635d1dcd8f324819870ba",
+      "XieLuoB14AsymmetricCode.m4_118_exact": "9fc3c1ce6f91cf3b09635bb543b01c4a39227e1997e39a6aa6ad202670a40311",
+      "XieLuoB14AsymmetricCode.odd_layer_criterion": "a845f9ed5df760b53135caecccbdc5485b699e425405ab1aefe9dfdb710f8808"
+    },
+    "binders": {
+      "XieLuoB14AsymmetricCode.xie_luo_b14_thm8_tight_false": 0,
+      "XieLuoB14AsymmetricCode.witness59_19_valid": 0,
+      "XieLuoB14AsymmetricCode.witness59_25_valid": 0,
+      "XieLuoB14AsymmetricCode.prime59_satisfies_thm8_part2_hyps": 0,
+      "XieLuoB14AsymmetricCode.m4_118_upper_bound": 2,
+      "XieLuoB14AsymmetricCode.m4_118_exact": 0,
+      "XieLuoB14AsymmetricCode.odd_layer_criterion": 3
+    },
+    "witness_coverage": {
+      "XieLuoB14AsymmetricCode.xie_luo_b14_thm8_tight_false": "inapplicable",
+      "XieLuoB14AsymmetricCode.witness59_19_valid": "inapplicable",
+      "XieLuoB14AsymmetricCode.witness59_25_valid": "inapplicable",
+      "XieLuoB14AsymmetricCode.prime59_satisfies_thm8_part2_hyps": "inapplicable",
+      "XieLuoB14AsymmetricCode.m4_118_upper_bound": "required",
+      "XieLuoB14AsymmetricCode.m4_118_exact": "inapplicable",
+      "XieLuoB14AsymmetricCode.odd_layer_criterion": "required"
+    },
+    "nonvacuity": {
+      "XieLuoB14AsymmetricCode.xie_luo_b14_thm8_tight_false": "True",
+      "XieLuoB14AsymmetricCode.witness59_19_valid": "True",
+      "XieLuoB14AsymmetricCode.witness59_25_valid": "True",
+      "XieLuoB14AsymmetricCode.prime59_satisfies_thm8_part2_hyps": "True",
+      "XieLuoB14AsymmetricCode.m4_118_upper_bound": "∃ (B : List (Fin 118)), ∃ (hB : XieLuoB14AsymmetricCode.IsB14Set 118 B), True",
+      "XieLuoB14AsymmetricCode.m4_118_exact": "True",
+      "XieLuoB14AsymmetricCode.odd_layer_criterion": "∃ (B : List (Fin 118)), ∃ (hnd : B.Nodup), ∃ (hodd : ∀ (b : Fin 118), b ∈ B → ↑b % 2 = 1 ∧ ↑b ≠ 59), True"
+    },
+    "witnesses": {
+      "XieLuoB14AsymmetricCode.m4_118_exact": [],
+      "XieLuoB14AsymmetricCode.m4_118_upper_bound": [
+        "XieLuoB14AsymmetricCode.Sanity.m4_118_upper_bound_nonvacuous"
+      ],
+      "XieLuoB14AsymmetricCode.odd_layer_criterion": [
+        "XieLuoB14AsymmetricCode.Sanity.odd_layer_criterion_nonvacuous"
+      ],
+      "XieLuoB14AsymmetricCode.prime59_satisfies_thm8_part2_hyps": [],
+      "XieLuoB14AsymmetricCode.witness59_19_valid": [],
+      "XieLuoB14AsymmetricCode.witness59_25_valid": [],
+      "XieLuoB14AsymmetricCode.xie_luo_b14_thm8_tight_false": []
+    },
+    "surface": [
+      "XieLuoB14AsymmetricCode.xieLuoThm8Part2Bound",
+      "XieLuoB14AsymmetricCode.IsB14Set",
+      "XieLuoB14AsymmetricCode.IsPrime",
+      "XieLuoB14AsymmetricCode.witness59_19",
+      "XieLuoB14AsymmetricCode.witness59_25",
+      "XieLuoB14AsymmetricCode.oddLayer"
+    ],
+    "domain_model_surface": [
+      "XieLuoB14AsymmetricCode.xieLuoThm8Part2Bound",
+      "XieLuoB14AsymmetricCode.IsB14Set",
+      "XieLuoB14AsymmetricCode.IsPrime",
+      "XieLuoB14AsymmetricCode.witness59_19",
+      "XieLuoB14AsymmetricCode.witness59_25",
+      "XieLuoB14AsymmetricCode.oddLayer"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "XieLuoB14AsymmetricCode.IsB14Set",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "XieLuoB14AsymmetricCode.oddLayer",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "XieLuoB14AsymmetricCode.odd_layer_criterion",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "XieLuoB14AsymmetricCode.prime59_satisfies_thm8_part2_hyps",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "XieLuoB14AsymmetricCode.prime59_satisfies_thm8_part2_hyps",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "XieLuoB14AsymmetricCode.xieLuoThm8Part2Bound",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "XieLuoB14AsymmetricCode.xieLuoThm8Part2Bound",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "XieLuoB14AsymmetricCode.xieLuoThm8Part2Bound",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "XieLuoB14AsymmetricCode.xie_luo_b14_thm8_tight_false",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "XieLuoB14AsymmetricCode.xie_luo_b14_thm8_tight_false",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "XieLuoB14AsymmetricCode.xieLuoThm8Part2Bound"
+        ],
+        "name": "XieLuoB14AsymmetricCode.Sanity.bound_p59_even_s",
+        "statement": "XieLuoB14AsymmetricCode.xieLuoThm8Part2Bound 59 29 2 22 = 18"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "XieLuoB14AsymmetricCode.IsB14Set"
+        ],
+        "name": "XieLuoB14AsymmetricCode.Sanity.m4_118_upper_bound_nonvacuous",
+        "statement": "∃ (B : List (Fin 118)), ∃ (x : XieLuoB14AsymmetricCode.IsB14Set 118 B), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "XieLuoB14AsymmetricCode.witness59_25",
+          "XieLuoB14AsymmetricCode.Sanity.witness59_25_mem_117._proof_1"
+        ],
+        "name": "XieLuoB14AsymmetricCode.Sanity.witness59_25_mem_117",
+        "statement": "⟨117, XieLuoB14AsymmetricCode.Sanity.witness59_25_mem_117._proof_1⟩ ∈ XieLuoB14AsymmetricCode.witness59_25"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "XieLuoB14AsymmetricCode.IsB14Set",
+          "XieLuoB14AsymmetricCode.Sanity.table2_p11"
+        ],
+        "name": "XieLuoB14AsymmetricCode.Sanity.table2_p11_isB14",
+        "statement": "XieLuoB14AsymmetricCode.IsB14Set 22 XieLuoB14AsymmetricCode.Sanity.table2_p11 ∧ XieLuoB14AsymmetricCode.Sanity.table2_p11.length = 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "XieLuoB14AsymmetricCode.IsB14Set",
+          "XieLuoB14AsymmetricCode.Sanity.table2_p13"
+        ],
+        "name": "XieLuoB14AsymmetricCode.Sanity.table2_p13_isB14",
+        "statement": "XieLuoB14AsymmetricCode.IsB14Set 26 XieLuoB14AsymmetricCode.Sanity.table2_p13 ∧ XieLuoB14AsymmetricCode.Sanity.table2_p13.length = 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "XieLuoB14AsymmetricCode.IsPrime"
+        ],
+        "name": "XieLuoB14AsymmetricCode.Sanity.not_isPrime_9",
+        "statement": "¬XieLuoB14AsymmetricCode.IsPrime 9"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "XieLuoB14AsymmetricCode.IsB14Set",
+          "XieLuoB14AsymmetricCode.Sanity.sanity11._proof_1",
+          "XieLuoB14AsymmetricCode.Sanity.not_isB14_collision._proof_1"
+        ],
+        "name": "XieLuoB14AsymmetricCode.Sanity.not_isB14_collision",
+        "statement": "¬XieLuoB14AsymmetricCode.IsB14Set 22 [⟨1, XieLuoB14AsymmetricCode.Sanity.sanity11._proof_1⟩, ⟨2, XieLuoB14AsymmetricCode.Sanity.not_isB14_collision._proof_1⟩]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "XieLuoB14AsymmetricCode.IsB14Set",
+          "XieLuoB14AsymmetricCode.Sanity.table2_p59"
+        ],
+        "name": "XieLuoB14AsymmetricCode.Sanity.table2_p59_isB14",
+        "statement": "XieLuoB14AsymmetricCode.IsB14Set 118 XieLuoB14AsymmetricCode.Sanity.table2_p59 ∧ XieLuoB14AsymmetricCode.Sanity.table2_p59.length = 18"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "XieLuoB14AsymmetricCode.xieLuoThm8Part2Bound"
+        ],
+        "name": "XieLuoB14AsymmetricCode.Sanity.bound_p13_even_s",
+        "statement": "XieLuoB14AsymmetricCode.xieLuoThm8Part2Bound 13 3 4 2 = 4"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "XieLuoB14AsymmetricCode.oddLayer",
+          "XieLuoB14AsymmetricCode.witness59_25"
+        ],
+        "name": "XieLuoB14AsymmetricCode.Sanity.oddLayer_witness59_25_len",
+        "statement": "(XieLuoB14AsymmetricCode.oddLayer 0 XieLuoB14AsymmetricCode.witness59_25).length + (XieLuoB14AsymmetricCode.oddLayer 1 XieLuoB14AsymmetricCode.witness59_25).length = 25"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "XieLuoB14AsymmetricCode.Sanity.odd_layer_criterion_nonvacuous",
+        "statement": "∃ (B : List (Fin 118)), ∃ (x : B.Nodup), ∃ (x : ∀ (b : Fin 118), b ∈ B → ↑b % 2 = 1 ∧ ↑b ≠ 59), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "XieLuoB14AsymmetricCode.IsB14Set",
+          "XieLuoB14AsymmetricCode.Sanity.sanity11"
+        ],
+        "name": "XieLuoB14AsymmetricCode.Sanity.sanity11_isB14",
+        "statement": "XieLuoB14AsymmetricCode.IsB14Set 22 XieLuoB14AsymmetricCode.Sanity.sanity11"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "XieLuoB14AsymmetricCode.witness59_25",
+          "XieLuoB14AsymmetricCode.Sanity.witness59_19_not_mem_59._proof_1"
+        ],
+        "name": "XieLuoB14AsymmetricCode.Sanity.witness59_25_not_mem_59",
+        "statement": "¬⟨59, XieLuoB14AsymmetricCode.Sanity.witness59_19_not_mem_59._proof_1⟩ ∈ XieLuoB14AsymmetricCode.witness59_25"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "XieLuoB14AsymmetricCode.xieLuoThm8Part2Bound"
+        ],
+        "name": "XieLuoB14AsymmetricCode.Sanity.bound_p83_odd_s",
+        "statement": "XieLuoB14AsymmetricCode.xieLuoThm8Part2Bound 83 41 2 33 = 37"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "XieLuoB14AsymmetricCode.witness59_19",
+          "XieLuoB14AsymmetricCode.Sanity.witness59_19_mem_9._proof_1"
+        ],
+        "name": "XieLuoB14AsymmetricCode.Sanity.witness59_19_mem_9",
+        "statement": "⟨9, XieLuoB14AsymmetricCode.Sanity.witness59_19_mem_9._proof_1⟩ ∈ XieLuoB14AsymmetricCode.witness59_19"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "XieLuoB14AsymmetricCode.IsB14Set",
+          "XieLuoB14AsymmetricCode.Sanity.not_isB14_zero_syndrome._proof_1"
+        ],
+        "name": "XieLuoB14AsymmetricCode.Sanity.not_isB14_zero_syndrome",
+        "statement": "¬XieLuoB14AsymmetricCode.IsB14Set 22 [⟨11, XieLuoB14AsymmetricCode.Sanity.not_isB14_zero_syndrome._proof_1⟩]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "XieLuoB14AsymmetricCode.oddLayer",
+          "XieLuoB14AsymmetricCode.witness59_19"
+        ],
+        "name": "XieLuoB14AsymmetricCode.Sanity.oddLayer_witness59_19_mem_1_0",
+        "statement": "0 ∈ XieLuoB14AsymmetricCode.oddLayer 1 XieLuoB14AsymmetricCode.witness59_19"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "XieLuoB14AsymmetricCode.oddLayer",
+          "XieLuoB14AsymmetricCode.witness59_19"
+        ],
+        "name": "XieLuoB14AsymmetricCode.Sanity.oddLayer_witness59_19_mem_0_2",
+        "statement": "2 ∈ XieLuoB14AsymmetricCode.oddLayer 0 XieLuoB14AsymmetricCode.witness59_19"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "XieLuoB14AsymmetricCode.IsB14Set",
+          "XieLuoB14AsymmetricCode.Sanity.sanity11._proof_1"
+        ],
+        "name": "XieLuoB14AsymmetricCode.Sanity.not_isB14_duplicate",
+        "statement": "¬XieLuoB14AsymmetricCode.IsB14Set 22 [⟨1, XieLuoB14AsymmetricCode.Sanity.sanity11._proof_1⟩, ⟨1, XieLuoB14AsymmetricCode.Sanity.sanity11._proof_1⟩]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "XieLuoB14AsymmetricCode.IsPrime"
+        ],
+        "name": "XieLuoB14AsymmetricCode.Sanity.not_isPrime_1",
+        "statement": "¬XieLuoB14AsymmetricCode.IsPrime 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "XieLuoB14AsymmetricCode.IsPrime"
+        ],
+        "name": "XieLuoB14AsymmetricCode.Sanity.isPrime_11",
+        "statement": "XieLuoB14AsymmetricCode.IsPrime 11"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "XieLuoB14AsymmetricCode.xieLuoThm8Part2Bound"
+        ],
+        "name": "XieLuoB14AsymmetricCode.Sanity.bound_p59_ne_19",
+        "statement": "XieLuoB14AsymmetricCode.xieLuoThm8Part2Bound 59 29 2 22 ≠ 19"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "XieLuoB14AsymmetricCode.oddLayer",
+          "XieLuoB14AsymmetricCode.witness59_19"
+        ],
+        "name": "XieLuoB14AsymmetricCode.Sanity.oddLayer_witness59_19_not_mem_0_0",
+        "statement": "¬0 ∈ XieLuoB14AsymmetricCode.oddLayer 0 XieLuoB14AsymmetricCode.witness59_19"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "XieLuoB14AsymmetricCode.xieLuoThm8Part2Bound"
+        ],
+        "name": "XieLuoB14AsymmetricCode.Sanity.bound_p11_odd_s",
+        "statement": "XieLuoB14AsymmetricCode.xieLuoThm8Part2Bound 11 5 2 1 = 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "XieLuoB14AsymmetricCode.witness59_19",
+          "XieLuoB14AsymmetricCode.Sanity.witness59_19_not_mem_59._proof_1"
+        ],
+        "name": "XieLuoB14AsymmetricCode.Sanity.witness59_19_not_mem_59",
+        "statement": "¬⟨59, XieLuoB14AsymmetricCode.Sanity.witness59_19_not_mem_59._proof_1⟩ ∈ XieLuoB14AsymmetricCode.witness59_19"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "XieLuoB14AsymmetricCode.xieLuoThm8Part2Bound"
+        ],
+        "name": "XieLuoB14AsymmetricCode.Sanity.bound_zero_s_branch",
+        "statement": "XieLuoB14AsymmetricCode.xieLuoThm8Part2Bound 11 5 2 0 = 4"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "XieLuoB14AsymmetricCode.Sanity.bound_p11_odd_s",
+        "XieLuoB14AsymmetricCode.Sanity.bound_p13_even_s",
+        "XieLuoB14AsymmetricCode.Sanity.bound_p59_even_s",
+        "XieLuoB14AsymmetricCode.Sanity.bound_p83_odd_s",
+        "XieLuoB14AsymmetricCode.Sanity.bound_zero_s_branch",
+        "XieLuoB14AsymmetricCode.Sanity.isPrime_11",
+        "XieLuoB14AsymmetricCode.Sanity.oddLayer_witness59_19_mem_0_2",
+        "XieLuoB14AsymmetricCode.Sanity.oddLayer_witness59_19_mem_1_0",
+        "XieLuoB14AsymmetricCode.Sanity.oddLayer_witness59_25_len",
+        "XieLuoB14AsymmetricCode.Sanity.sanity11_isB14",
+        "XieLuoB14AsymmetricCode.Sanity.table2_p11_isB14",
+        "XieLuoB14AsymmetricCode.Sanity.table2_p13_isB14",
+        "XieLuoB14AsymmetricCode.Sanity.table2_p59_isB14",
+        "XieLuoB14AsymmetricCode.Sanity.witness59_19_mem_9",
+        "XieLuoB14AsymmetricCode.Sanity.witness59_25_mem_117"
+      ],
+      "negative": [
+        "XieLuoB14AsymmetricCode.Sanity.bound_p59_ne_19",
+        "XieLuoB14AsymmetricCode.Sanity.not_isB14_collision",
+        "XieLuoB14AsymmetricCode.Sanity.not_isB14_duplicate",
+        "XieLuoB14AsymmetricCode.Sanity.not_isB14_zero_syndrome",
+        "XieLuoB14AsymmetricCode.Sanity.not_isPrime_1",
+        "XieLuoB14AsymmetricCode.Sanity.not_isPrime_9",
+        "XieLuoB14AsymmetricCode.Sanity.oddLayer_witness59_19_not_mem_0_0",
+        "XieLuoB14AsymmetricCode.Sanity.witness59_19_not_mem_59",
+        "XieLuoB14AsymmetricCode.Sanity.witness59_25_not_mem_59"
+      ]
+    }
+  },
+  "reader_copy_rewrites": {
+    "lake-manifest.json": {
+      "source_sha256": "bba5bf67ce7cd51f8bf4450509066fff4c8f9815518eaf96e2ba2b0956e252d2",
+      "reader_sha256": "38f397a762e6745ae8f32b3e2834d1e6d44f8d760e57b5754e9bae87699b76ad",
+      "reason": "manifest-name-sync"
+    }
+  }
+}

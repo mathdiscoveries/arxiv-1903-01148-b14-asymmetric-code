@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "XieLuoB14AsymmetricCode.xie_luo_b14_thm8_tight_false",
+    "XieLuoB14AsymmetricCode.witness59_19_valid",
+    "XieLuoB14AsymmetricCode.witness59_25_valid",
+    "XieLuoB14AsymmetricCode.prime59_satisfies_thm8_part2_hyps",
+    "XieLuoB14AsymmetricCode.m4_118_upper_bound",
+    "XieLuoB14AsymmetricCode.m4_118_exact",
+    "XieLuoB14AsymmetricCode.odd_layer_criterion"
+  ],
+  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "enable_nanoda": false
+}

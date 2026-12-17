@@ -1,0 +1,239 @@
+{
+  "schema_version": 2,
+  "target": "XieLuoB14AsymmetricCode",
+  "spec_module": "Challenge",
+  "spec_sha256": "58c8557b6af1cac83a13c6aad33242dadb3bf083a5218423a26adad79e1715f3",
+  "sources_sha256": "ee92d6c116f90e121fd4b375f8a200200eb7b7d299fdd791ad7ac82a54fa4ad3",
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "discipline": "info-coding",
+  "open_problems": [],
+  "external_hypotheses": [],
+  "scope": {
+    "claims_total": 7,
+    "claims_exact_in_lean": 7,
+    "compared_theorems": 7,
+    "axiom_reports": 7,
+    "summary": "7 of 7 claims in the informal claim ledger are stated exactly in Challenge.lean (5 of 5 main, 5 of 5 abstract); 6 of 6 domain-model definitions are faithful; 10 of 10 spec footguns are safe. Verify.lean issues #print axioms for exactly the 7 compared theorems listed in Challenge.lean; Sanity.lean declarations are not among them. C4 adopts the second Theorem 8(2) congruence (p-2)^t*3^s = 1 (mod p), matching Table 2; the first displayed congruence gives 4*57*3^22 mod 118 = 116 at p = 59."
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "lean_theorem": "XieLuoB14AsymmetricCode.xie_luo_b14_thm8_tight_false",
+      "lean_decl": "XieLuoB14AsymmetricCode.xie_luo_b14_thm8_tight_false",
+      "lean_statement_sha256": "12dedbbb3e01a64d615144536765a2c67489f200a430c1b3ba7240df0ad5136e",
+      "informal_statement": "The Xie–Luo tightness conjecture (`arXiv:1903.01148v1`, Section V) fails in the Theorem 8(2)\nregime: it is false that for every prime $p \\ge 5$ with $n = \\mathrm{ord}_p(3)$ odd, $2 \\notin \\langle 3 \\rangle_p$,\neven index $t = |\\langle 2, 3 \\rangle_p| / n$, and $s < n$ with $(p - 2)^t \\cdot 3^s \\equiv 1 \\pmod p$,\nevery $B_1[4](2p)$ set $B \\subseteq \\mathbb{Z}_{2p}$ satisfies $|B| \\le L(p)$.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": null,
+      "outside_lean_barrier": null
+    },
+    {
+      "id": "C2",
+      "lean_theorem": "XieLuoB14AsymmetricCode.witness59_19_valid",
+      "lean_decl": "XieLuoB14AsymmetricCode.witness59_19_valid",
+      "lean_statement_sha256": "02a694a54c535d610b00a4984e81a0918911238c9404ec5db4eb2dfe614a4520",
+      "informal_statement": "The explicit 19-element set `witness59_19 = {9, 13, 15, 17, 19, 21, 23, 25, 29, 31, 33, 35, 43, 53, 55, 61, 67, 71, 73} ⊆ ℤ/118ℤ` is a valid $B_1[4](118)$ set of cardinality $19$, strictly exceeding the Theorem 8(2) lower bound `xieLuoThm8Part2Bound 59 29 2 22 = 18`.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": null,
+      "outside_lean_barrier": null
+    },
+    {
+      "id": "C3",
+      "lean_theorem": "XieLuoB14AsymmetricCode.witness59_25_valid",
+      "lean_decl": "XieLuoB14AsymmetricCode.witness59_25_valid",
+      "lean_statement_sha256": "5be59cb6a09343afa35472525b19b5a5a85f828f4015628543f161dfb971b8e4",
+      "informal_statement": "The explicit 25-element set `witness59_25 = {3, 5, 7, 11, 13, 19, 23, 27, 37, 45, 49, 53, 55, 61, 71, 75, 77, 79, 87, 89, 93, 101, 103, 109, 117} ⊆ ℤ/118ℤ` is a valid $B_1[4](118)$ set of cardinality $25$, exceeding the Theorem 8(2) lower bound `xieLuoThm8Part2Bound 59 29 2 22 = 18` by $7$.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": null,
+      "outside_lean_barrier": null
+    },
+    {
+      "id": "C4",
+      "lean_theorem": "XieLuoB14AsymmetricCode.prime59_satisfies_thm8_part2_hyps",
+      "lean_decl": "XieLuoB14AsymmetricCode.prime59_satisfies_thm8_part2_hyps",
+      "lean_statement_sha256": "f8d9f0952c2e01289fe8867262c6aad367a6193012bd1080841c5bea3c72e971",
+      "informal_statement": "The prime $p = 59$ with parameters $(n, t, s) = (29, 2, 22)$ satisfies every hypothesis of the adopted Theorem 8(2) specification (`arXiv:1903.01148v1`, Section V.2, matching Table 2): $59$ is prime and $\\ge 5$, $\\mathrm{ord}_{59}(3) = 29$ is odd, $2 \\notin \\langle 3 \\rangle_{59}$, the index $t = 2$ of $\\langle 3 \\rangle_{59}$ in $\\langle 2, 3 \\rangle_{59}$ is even (with $2^2 \\equiv 3^7 \\pmod{59}$), and $s = 22 < 29$ satisfies the adopted second congruence $(59 - 2)^2 \\cdot 3^{22} \\equiv 1 \\pmod{59}$ (whereas the source's first displayed congruence $4 (p - 2)^{t-1} 3^s \\equiv 2 \\pmod{2p}$ fails at $p = 59$ with $116 \\not\\equiv 2 \\pmod{118}$).",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": null,
+      "outside_lean_barrier": null
+    },
+    {
+      "id": "C5",
+      "lean_theorem": "XieLuoB14AsymmetricCode.m4_118_upper_bound",
+      "lean_decl": "XieLuoB14AsymmetricCode.m4_118_upper_bound",
+      "lean_statement_sha256": "54885abf7e0b09e4449c208e2e2b106160f9013b395635d1dcd8f324819870ba",
+      "informal_statement": "Every B_1[4](118) set B in Z_118 (allowing all lifts without parity restriction) has cardinality at most 25.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "XieLuoB14AsymmetricCode.Sanity.m4_118_upper_bound_nonvacuous",
+      "outside_lean_barrier": null
+    },
+    {
+      "id": "C6",
+      "lean_theorem": "XieLuoB14AsymmetricCode.m4_118_exact",
+      "lean_decl": "XieLuoB14AsymmetricCode.m4_118_exact",
+      "lean_statement_sha256": "9fc3c1ce6f91cf3b09635bb543b01c4a39227e1997e39a6aa6ad202670a40311",
+      "informal_statement": "Exact determination M_4(118) = 25: there exists a B_1[4](118) set of cardinality 25 and every B_1[4](118) set has cardinality at most 25.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": null,
+      "outside_lean_barrier": null
+    },
+    {
+      "id": "C7",
+      "lean_theorem": "XieLuoB14AsymmetricCode.odd_layer_criterion",
+      "lean_decl": "XieLuoB14AsymmetricCode.odd_layer_criterion",
+      "lean_statement_sha256": "a845f9ed5df760b53135caecccbdc5485b699e425405ab1aefe9dfdb710f8808",
+      "informal_statement": "Let $B$ be a set of odd residues modulo $118$ with $59 \\notin B$ (represented as a duplicate-free list `B : List (Fin 118)` with `b.val % 2 = 1` and `b.val ≠ 59` for all `b ∈ B`), and let $R$ be its image modulo $59$. For $\\varepsilon \\in \\{0, 1\\}$ put $A_\\varepsilon = \\{a \\in \\mathbb{Z}_{29} : 2^\\varepsilon 3^a \\in R\\}$ (`oddLayer 0 B` and `oddLayer 1 B`). Then $|B| = |A_0| + |A_1|$, and $B$ is a $B_1[4](118)$ set if and only if both conditions hold: (1) neither $A_0$ nor $A_1$ contains two elements $a$ and $a + 1$ of $\\mathbb{Z}_{29}$; (2) $A_0 \\cap A_1 = \\emptyset$ and $A_0 \\cap (A_1 + 7) = \\emptyset$.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "XieLuoB14AsymmetricCode.Sanity.odd_layer_criterion_nonvacuous",
+      "outside_lean_barrier": null
+    }
+  ],
+  "domain_model_checks": [
+    {
+      "decl": "XieLuoB14AsymmetricCode.xieLuoThm8Part2Bound",
+      "discipline": "info-coding",
+      "canonical_reference": "arXiv:1903.01148v1 Section V.2, Theorem 8(2) three-branch lower bound",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "notes": "Branches s = 0, odd s, even s > 0 match the source formula with |Lambda_p| = (p-1)/(nt); each numerator is even under the hypotheses, so lam*X/2 equals |Lambda_p|*X/2. Sanity branch tests give 3, 4, 18, 37 and 4 for the p = 11, 13, 59, 83 and s = 0 cases, matching Python."
+    },
+    {
+      "decl": "XieLuoB14AsymmetricCode.IsB14Set",
+      "discipline": "info-coding",
+      "canonical_reference": "arXiv:1903.01148v1 Section II, B_1[lambda](q) set with lambda = 4",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "notes": "Injectivity of the syndrome map on weight-at-most-1 error patterns with magnitudes 1..4, including distinctness from the zero syndrome; representing B as a Nodup List (Fin q) is equivalent to a set of residues."
+    },
+    {
+      "decl": "XieLuoB14AsymmetricCode.IsPrime",
+      "discipline": "info-coding",
+      "canonical_reference": "Standard primality over Nat",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "notes": "2 <= p and every divisor is 1 or p; Sanity tests 11 prime, 9 and 1 not prime."
+    },
+    {
+      "decl": "XieLuoB14AsymmetricCode.witness59_19",
+      "discipline": "info-coding",
+      "canonical_reference": "Explicit 19-element list in Z_118 (the informal claim ledger Claim 2)",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "notes": "Entries match the informal claim ledger list element by element."
+    },
+    {
+      "decl": "XieLuoB14AsymmetricCode.witness59_25",
+      "discipline": "info-coding",
+      "canonical_reference": "Explicit 25-element list in Z_118 (the informal claim ledger Claim 3)",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "notes": "Entries match the informal claim ledger list element by element."
+    },
+    {
+      "decl": "XieLuoB14AsymmetricCode.oddLayer",
+      "discipline": "info-coding",
+      "canonical_reference": "Exponent layers A_eps of draft1 Lemma 4.1 (the informal claim ledger)",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "notes": "Filter over finRange 29 keeps a exactly when some b has b mod 59 = 2^eps*3^a mod 59; duplicate-free and in canonical order as stated."
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "XieLuoB14AsymmetricCode.IsB14Set",
+      "kind": "modulo_operator",
+      "status": "safe",
+      "blocking": false,
+      "justification": "Nat % q on natural representatives in [0, q) is residue arithmetic in Z_q; at q = 0 only the empty list exists."
+    },
+    {
+      "declaration": "XieLuoB14AsymmetricCode.oddLayer",
+      "kind": "modulo_operator",
+      "status": "safe",
+      "blocking": false,
+      "justification": "Both sides are reduced % 59, so the Bool test is equality in Z_59."
+    },
+    {
+      "declaration": "XieLuoB14AsymmetricCode.odd_layer_criterion",
+      "kind": "modulo_operator",
+      "status": "safe",
+      "blocking": false,
+      "justification": "b.val % 2 = 1 is the parity of the representative, which is well defined on Z_118 because 118 is even; Fin 29 shifts wrap."
+    },
+    {
+      "declaration": "XieLuoB14AsymmetricCode.prime59_satisfies_thm8_part2_hyps",
+      "kind": "modulo_operator",
+      "status": "safe",
+      "blocking": false,
+      "justification": "Closed numerals; every residue matches the Python values (3^29 = 1, 57^2*3^22 = 1, 2^2 = 3^7 mod 59)."
+    },
+    {
+      "declaration": "XieLuoB14AsymmetricCode.prime59_satisfies_thm8_part2_hyps",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "blocking": false,
+      "justification": "59 - 2 = 57; no truncation."
+    },
+    {
+      "declaration": "XieLuoB14AsymmetricCode.xieLuoThm8Part2Bound",
+      "kind": "division_operator",
+      "status": "safe",
+      "blocking": false,
+      "justification": "(p-1)/(n*t) is exact under the C1 hypotheses since n*t = |<2,3>_p| divides p-1; the final /2 is exact since every branch numerator is even when n is odd; at p = 59 it gives 36/2 = 18."
+    },
+    {
+      "declaration": "XieLuoB14AsymmetricCode.xieLuoThm8Part2Bound",
+      "kind": "modulo_operator",
+      "status": "safe",
+      "blocking": false,
+      "justification": "s % 2 = 1 is the exact odd/even branch test of Theorem 8(2)."
+    },
+    {
+      "declaration": "XieLuoB14AsymmetricCode.xieLuoThm8Part2Bound",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "blocking": false,
+      "justification": "p-1, n-1, t-1 and n-s are non-negative under p >= 5, n > 0, t > 0, s < n, so no truncation in the regime used."
+    },
+    {
+      "declaration": "XieLuoB14AsymmetricCode.xie_luo_b14_thm8_tight_false",
+      "kind": "modulo_operator",
+      "status": "safe",
+      "blocking": false,
+      "justification": "p >= 5 > 0; 3^k % p != 2 is exact non-membership of 2 in <3>_p because 2 < p."
+    },
+    {
+      "declaration": "XieLuoB14AsymmetricCode.xie_luo_b14_thm8_tight_false",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "blocking": false,
+      "justification": "p - 2 with p >= 5 never truncates; it is the residue -2 mod p."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+'XieLuoB14AsymmetricCode.xie_luo_b14_thm8_tight_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XieLuoB14AsymmetricCode.witness59_19_valid' depends on axioms: [propext, Quot.sound]
+'XieLuoB14AsymmetricCode.witness59_25_valid' depends on axioms: [propext, Quot.sound]
+'XieLuoB14AsymmetricCode.prime59_satisfies_thm8_part2_hyps' depends on axioms: [propext, Quot.sound]
+'XieLuoB14AsymmetricCode.m4_118_upper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XieLuoB14AsymmetricCode.m4_118_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XieLuoB14AsymmetricCode.odd_layer_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
